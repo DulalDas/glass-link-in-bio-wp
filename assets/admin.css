@@ -1,0 +1,8 @@
+#ddgb-admin label{display:block;font-weight:600;margin:0 0 10px}#ddgb-admin .ddgb-a-row{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;margin-bottom:12px}
+.ddgb-a-fields{flex:1;min-width:260px}.ddgb-a-avatar{text-align:center}.ddgb-a-avatar img{display:block;border-radius:50%;background:#e6e9f2;margin:0 auto 8px;object-fit:cover}
+.ddgb-a-check{align-self:flex-end}
+.ddgb-item{display:grid;grid-template-columns:24px 1.2fr 2fr 130px auto;gap:8px;align-items:center;padding:10px;margin-bottom:8px;border:1px solid #dcdfe8;border-radius:14px;background:#fff}
+.ddgb-item.is-off{opacity:.55}.ddgb-handle{cursor:grab;color:#8a90a2;text-align:center;user-select:none}
+.ddgb-item .more{grid-column:2 / -1;display:flex;gap:12px;flex-wrap:wrap;font-size:12px;align-items:center}
+.ddgb-item.dragging{opacity:.4}
+.ddgb-soc{grid-template-columns:140px 1fr auto}
